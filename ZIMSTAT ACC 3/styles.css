@@ -1,0 +1,73 @@
+body{
+    font-family: 'Roboto Condensed', sans-serif;
+    margin: 20px;
+    color: #292828;
+    background-color: whitesmoke;
+
+}
+.Personal_Details,.kin_form,.organisation_details{
+
+    padding-left: 300px;
+}
+h1{
+   padding-left: 300px;
+   display: inline-block;
+}
+
+h2{ padding-left:100px;
+    
+   
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input {
+    width: 520px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #222121;
+    box-shadow: inset 1px 1px 4px rgb(197, 197, 197);
+    border-radius: 10px;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+   
+
+}
+.Submitbutton{
+    padding-left: 500px;
+    
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    
+    text-align: center;
+
+}
+.Generatebutton{
+    padding-left: 500px;
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}

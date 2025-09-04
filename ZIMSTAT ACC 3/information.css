@@ -1,0 +1,21 @@
+
+body{
+	font-size: 30px;
+}
+table{
+	padding-left: 100px;
+	
+	border: 1px solid black;
+
+}
+.head1{
+	border: 1px solid black;
+	position: relative;
+
+	
+}
+.heading{
+	text-align: center;
+	border: 1px solid black;
+}
+
